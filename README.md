@@ -40,6 +40,12 @@ Built as hands-on preparation for SOC Analyst / Cloud Security Analyst roles, re
 - [ ] Full SOC analyst investigation
 - [ ] Writeup
 
+## Documentation
+
+- [CONFIGURATION.md](CONFIGURATION.md) — full VM specs and network configuration
+- [COMMANDS.md](COMMANDS.md) — actual commands run, by VM/phase
+- [screenshots/](screenshots) — build screenshots (VM 1 and VM 2)
+
 ## Troubleshooting log
 
 - **DNS resolution failure after LAN reconfiguration**: VM could reach the internet by IP but not resolve domain names. Diagnosed by testing in layers (ping gateway → ping external IP → test DNS directly) — traced to pfSense's DNS resolver needing time to restart after LAN IP changes, resolved on its own once confirmed.
