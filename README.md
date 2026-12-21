@@ -44,6 +44,7 @@ Built as hands-on preparation for SOC Analyst / Cloud Security Analyst roles, re
 
 - [CONFIGURATION.md](CONFIGURATION.md) — full VM specs and network configuration
 - [COMMANDS.md](COMMANDS.md) — actual commands run, by VM/phase
+- [REPORT_TEMPLATE.md](REPORT_TEMPLATE.md) — incident report template, to be filled in at Phase 9
 - [screenshots/](screenshots) — build screenshots (VM 1 and VM 2)
 
 ## Troubleshooting log
