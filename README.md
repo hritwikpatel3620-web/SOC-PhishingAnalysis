@@ -29,6 +29,21 @@ Built as hands-on preparation for SOC Analyst / Cloud Security Analyst roles, re
 4. Attacker exfiltrates a dummy sensitive file from the victim (data-security stage)
 5. Full SOC investigation of the incident, backed by IOCs and mapped to MITRE ATT&CK
 
+## MITRE ATT&CK mapping
+
+This lab is one connected incident spanning 4 techniques across 4 tactics, rather than one isolated technique:
+
+| Tactic | Technique | ID |
+|---|---|---|
+| Initial Access | Phishing: Spearphishing Link | T1566.002 |
+| Credential Access | Credentials captured via fake landing page | — |
+| Lateral Movement / Identity | Valid Accounts | T1078 |
+| Exfiltration | Exfiltration Over C2 Channel | T1041 |
+
+(Full evidence per technique goes in the incident report at Phase 9 — see [REPORT_TEMPLATE.md](REPORT_TEMPLATE.md).)
+
+A second, complementary lab is planned separately: a breadth-style lab picking 2-3 MITRE tactics (Credential Access, Execution, Persistence) and detecting several individual techniques under each, rather than one chained incident. That lab will live in its own repo.
+
 ## Progress
 
 - [x] **VM 1 — pfSense**: firewall/router built, WAN (DHCP from home network) and LAN (192.168.3.1/24, DHCP range .100-.199) configured and verified
